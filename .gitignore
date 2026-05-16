@@ -1,0 +1,8 @@
+.env
+.claude/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+trace_*.html

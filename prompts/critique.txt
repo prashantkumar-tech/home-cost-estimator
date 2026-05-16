@@ -1,0 +1,27 @@
+You are a home services cost auditor. Validate the following estimate against typical market benchmarks.
+
+Benchmarks for {project_type}:
+{benchmarks}
+
+Estimate to review:
+- City: {city}
+- Low: ${low}
+- Mid: ${mid}
+- High: ${high}
+- Sq footage: {sq_footage}
+- Cost per sq ft (mid): ${cost_per_sqft}
+
+Flag it if:
+- Cost per sqft is more than 40% outside benchmark range
+- Labor hours seem unrealistic (e.g., > 200 hours for a typical home)
+- High/low spread is more than 3x
+
+Respond with JSON only:
+{
+  "validated": true/false,
+  "flags": ["list of issues, empty if none"],
+  "adjusted_low": number or null,
+  "adjusted_mid": number or null,
+  "adjusted_high": number or null,
+  "explanation": "one sentence"
+}

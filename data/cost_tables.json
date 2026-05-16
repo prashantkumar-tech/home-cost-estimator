@@ -1,0 +1,109 @@
+{
+  "_data_source": {
+    "program": "BLS Occupational Employment and Wage Statistics (OEWS)",
+    "survey_period": "May 2025",
+    "release_date": "May 15, 2026",
+    "release_id": "USDL-26-0725",
+    "note": "Median hourly wages. All 12 metros matched directly to MSA-level data with no approximations. Raw employee wage rates — contractor markup for overhead/profit/insurance applied separately.",
+    "painting_soc": "47-2141 Painters, Construction and Maintenance",
+    "cleaning_soc": "37-2012 Maids and Housekeeping Cleaners"
+  },
+  "labor_rates": {
+    "painting": {
+      "default": 24,
+      "metro": {
+        "new york": 30,
+        "san francisco": 31,
+        "los angeles": 28,
+        "chicago": 30,
+        "houston": 22,
+        "phoenix": 23,
+        "philadelphia": 28,
+        "seattle": 29,
+        "miami": 23,
+        "denver": 28,
+        "boston": 28,
+        "austin": 22
+      }
+    },
+    "cleaning": {
+      "default": 17,
+      "metro": {
+        "new york": 21,
+        "san francisco": 22,
+        "los angeles": 21,
+        "chicago": 18,
+        "houston": 14,
+        "phoenix": 17,
+        "philadelphia": 17,
+        "seattle": 22,
+        "miami": 17,
+        "denver": 19,
+        "boston": 19,
+        "austin": 16
+      }
+    }
+  },
+  "painting": {
+    "hours_per_sqft": {
+      "interior": {
+        "good": 0.015,
+        "fair": 0.020,
+        "poor": 0.028
+      },
+      "exterior": {
+        "good": 0.018,
+        "fair": 0.025,
+        "poor": 0.033
+      }
+    },
+    "coats_multiplier": {
+      "1": 0.7,
+      "2": 1.0,
+      "3": 1.35,
+      "4": 1.65
+    },
+    "paint_cost_per_sqft": {
+      "budget": 0.25,
+      "standard": 0.40,
+      "premium": 0.65
+    },
+    "supplies_cost_per_sqft": 0.10,
+    "benchmarks": {
+      "interior_per_sqft_low": 1.50,
+      "interior_per_sqft_high": 4.50,
+      "exterior_per_sqft_low": 1.75,
+      "exterior_per_sqft_high": 5.00
+    }
+  },
+  "cleaning": {
+    "base_hours": {
+      "regular": 0.015,
+      "deep": 0.025,
+      "move": 0.035
+    },
+    "room_add_hours": {
+      "regular": 0.5,
+      "deep": 0.75,
+      "move": 1.0
+    },
+    "supplies_flat": {
+      "regular": 15,
+      "deep": 30,
+      "move": 45
+    },
+    "add_ons": {
+      "carpet_per_room": 25,
+      "oven": 40,
+      "windows_per_window": 8
+    },
+    "benchmarks": {
+      "regular_per_sqft_low": 0.08,
+      "regular_per_sqft_high": 0.18,
+      "deep_per_sqft_low": 0.15,
+      "deep_per_sqft_high": 0.30,
+      "move_per_sqft_low": 0.20,
+      "move_per_sqft_high": 0.40
+    }
+  }
+}
